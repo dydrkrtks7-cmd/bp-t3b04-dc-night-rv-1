@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sinchon-room-note.hwagok-karaoke-insider.xyz/sitemap.xml
+Sitemap: https://sinchon-room-note.hwagok-karaoke-insider.xyz/sitemap-pages.xml
